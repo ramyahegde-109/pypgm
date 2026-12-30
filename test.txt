@@ -1,2 +1,2 @@
 This line has trailing spaces
-API_KEY=ABC
+API_KEY
