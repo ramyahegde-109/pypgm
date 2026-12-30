@@ -1,0 +1,22 @@
+95ab5b2 add team meeting details
+e99d227 create initial desk file
+1e90767 Merge pull request #1 from ramyahegde-109/feature-readme
+543c41e add contributing section
+3f2b60b Merge branch 'main' of https://github.com/ramyahegde-109/pypgm
+710f3b5 add revision timetable milestone
+f3342a4 complete the topic list
+0bd34bc adding pypgm in pypgm
+b557e88 update main branch
+2632324 Update README.md
+c7ef729 added search feature
+82e50a0 Revert "add incorrect content"
+4df0662 add incorrect content
+4b795c0 resolved merge conflict
+91769b6 update project content in main
+75ad4ba added dashboard feature
+f7e98e2 added original project content
+5097624 merge feature-profile into main
+68d1b42 added profile feature
+6bad972 added login feature
+f19ab3a updated file1 with contents
+089129f added files to GitLab
